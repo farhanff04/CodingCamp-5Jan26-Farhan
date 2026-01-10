@@ -1,1 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Farhan</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header>
+        <h1>Todo List Website - Farhan</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Form Section -->
+        <section class="form-section">
+            <form>
+                <!-- Todo Input -->
+                <input type="text" id="todo-input" placeholder="Enter a new todo item">
+
+                <!-- Date Input -->
+                <input type="date" id="todo-date" placeholder="Enter due date">
+            </form>
+
+            <!-- Add Button -->
+            <button onclick="addTodo()" type="button">Add Todo</button>
+        </section>
+
+        <!-- Action Section -->
+        <section class="action-section">
+            <!-- Clear All Button -->
+            <button onclick="removeAllTodo()" class="clear-btn">Clear All Todos</button>
+
+            <!-- Filter Options -->
+            <div class="filter-controls">
+                <select id="filter-type">
+                    <option value="all">All</option>
+                    <option value="today">Today</option>
+                    <option value="overdue">Overdue</option>
+                    <option value="upcoming">Upcoming</option>
+                </select>
+                <input type="text" id="filter-text" placeholder="Search todos...">
+                <button onclick="filterTodo()">Filter Todos</button>
+            </div>
+        </section>
+
+        <!-- Todo List Section -->
+        <section class="todo-section">
+            <header>
+                <h2>List of Todos</h2>
+            </header>
+
+            <ul id="todo-list">
+                <!-- Todo items will be dynamically added here -->
+                <li>No todos available</li>
+            </ul>
+        </section>
+    </main>
+
+
+
+    <!-- JS External -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
